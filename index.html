@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <div class="search-box">
+        <input type="text" placeholder="Enter your City or State...." id="cityInput">
+        <button onclick="getWeather()">Search</button>
+      </div>
+
+      <div class="loader" id="loader" style="display:none">
+        <div class="spinner"></div>
+        <p>Fetching weather...</p>
+      </div>
+      
+      <div class="weather-body" id="weatherBody" style="display:none">
+        <h2 id="cityName"></h2>
+        <p id="weatherIcon" style="font-size:70px; margin:5px 0;"></p>
+        <p id="temp"></p>
+        <p id="description"></p>
+        <div class="details">
+          <span id="humidity"></span>
+          <span id="wind"></span>
+        </div>
+      </div>
+
+      <p id="errorMsg" style="display:none">City not found!</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
